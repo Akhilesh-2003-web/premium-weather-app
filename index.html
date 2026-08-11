@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ankit Weather</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="weather-app">
+
+        <!-- ================= HEADER ================= -->
+
+        <header class="header">
+
+            <div class="brand">
+                <span class="brand-icon">☁️</span>
+
+                <div>
+                    <h1>Ankit Weather</h1>
+                    <p>Live Weather Dashboard</p>
+                </div>
+            </div>
+
+            <div class="creator">
+                <span>Created by</span>
+                <strong>Ankit Shakya</strong>
+            </div>
+
+        </header>
+
+
+        <!-- ================= SEARCH ================= -->
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input type="text" id="cityInput" placeholder="Search city..." autocomplete="off">
+
+                <button id="searchBtn">
+                    Search
+                </button>
+
+            </div>
+
+            <p id="message"></p>
+
+        </section>
+
+
+        <!-- ================= CURRENT WEATHER ================= -->
+
+        <section id="currentWeather" class="weather-card hidden">
+
+            <div class="weather-top">
+
+                <div class="location">
+
+                    <p class="small-title">
+                        CURRENT WEATHER
+                    </p>
+
+                    <h2 id="cityName">
+                        Lucknow
+                    </h2>
+
+                    <p id="countryName">
+                        India
+                    </p>
+
+                </div>
+
+
+                <div class="date-box">
+
+                    <p id="currentDate">
+                        Today
+                    </p>
+
+                    <p id="currentTime">
+                        --:--
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Main Temperature -->
+
+            <div class="main-weather">
+
+                <div class="weather-icon-wrapper">
+
+                    <span id="weatherIcon">
+                        ☀️
+                    </span>
+
+                </div>
+
+
+                <div class="temperature-box">
+
+                    <h3 id="temperature">
+                        --°C
+                    </h3>
+
+                    <p id="weatherDescription">
+                        Clear Sky
+                    </p>
+
+                    <p class="feels-like">
+                        Feels like
+                        <strong id="feelsLike">
+                            --°C
+                        </strong>
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Weather Information -->
+
+            <div class="weather-info">
+
+                <div class="info-card">
+
+                    <span class="info-icon">
+                        💧
+                    </span>
+
+                    <div>
+                        <p>Humidity</p>
+                        <strong id="humidity">
+                            --%
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <span class="info-icon">
+                        💨
+                    </span>
+
+                    <div>
+                        <p>Wind Speed</p>
+                        <strong id="windSpeed">
+                            -- km/h
+                        </strong>
+                    </div>
+
+                </div>
+
+
+                <div class="info-card">
+
+                    <span class="info-icon">
+                        🌧️
+                    </span>
+
+                    <div>
+                        <p>Precipitation</p>
+                        <strong id="rain">
+                            -- mm
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FORECAST ================= -->
+
+        <section id="forecastSection" class="forecast-section hidden">
+
+            <div class="section-heading">
+
+                <div>
+                    <p>WEATHER OUTLOOK</p>
+                    <h2>5 Day Forecast</h2>
+                </div>
+
+                <span>📅</span>
+
+            </div>
+
+
+            <div id="forecastContainer" class="forecast-container">
+
+                <!-- JavaScript forecast cards yahan banayega -->
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= FOOTER ================= -->
+
+        <footer class="footer">
+
+            <p>
+                Weather data powered by Open-Meteo
+            </p>
+
+            <p>
+                © 2026
+                <strong>Ankit Shakya</strong>
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
